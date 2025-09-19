@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Cortexis Learning Hub</title>
+
+  <!-- Font Awesome for icons (fallbacks are fine if blocked) -->
+  <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+        integrity="sha512-..." crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- Main stylesheet -->
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+  <!-- Header / Navigation -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <h1>Cortexis Learning Hub</h1>
+        <p class="tag">Learn. Build. Grow with Cortexis Learning Hub</p>
+      </div>
+
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#modules">Modules</a>
+        <a href="#tools">Tools</a>
+        <a href="#profile">Profile</a>
+        <a href="#blog">Blog</a>
+        <a href="#faq">FAQ</a>
+        <a href="#feedback">Feedback</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section id="hero" class="hero">
+    <div class="container hero-inner">
+      <div class="hero-text">
+        <h2>Learn. Build. Grow with Cortexis Learning Hub</h2>
+        <p class="lead">Practical courses and hands-on tools to sharpen your web skills — start building real projects today.</p>
+        <a class="btn" href="#modules">Start Learning</a>
+      </div>
+      <div class="hero-art">
+        <!-- decorative SVG or image -->
+        <img src="https://images.pexels.com/photos/1181671/pexels-photo-1181671.jpeg"
+             alt="People learning and coding" />
+      </div>
+    </div>
+  </section>
+
+  <!-- MODULES / SERVICES (Task 2) -->
+  <section id="modules" class="services container">
+    <h2>Our Learning Modules</h2>
+    <div class="service-grid" role="list">
+      <article class="service-card" role="listitem" tabindex="0">
+        <div class="icon">💻</div>
+        <h3>Web Development</h3>
+        <p>Build fast, responsive websites using HTML, CSS and JavaScript — projects you can show on your portfolio.</p>
+      </article>
+
+      <article class="service-card" role="listitem" tabindex="0">
+        <div class="icon">🎨</div>
+        <h3>UI / UX Design</h3>
+        <p>Learn design thinking, mockups and prototyping to make interfaces users love.</p>
+      </article>
+
+      <article class="service-card" role="listitem" tabindex="0">
+        <div class="icon">🛠️</div>
+        <h3>DevOps</h3>
+        <p>Understand CI/CD, cloud basics, and deployment workflows to ship projects safely.</p>
+      </article>
+
+      <article class="service-card" role="listitem" tabindex="0">
+        <div class="icon">📣</div>
+        <h3>Digital Marketing</h3>
+        <p>SEO & growth basics to get your work noticed and measure what matters.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- TOOLS (Task 5 + Task 7) -->
+  <section id="tools" class="tools container" aria-label="Interactive tools">
+    <h2>Interactive Tools</h2>
+    <div class="tools-grid">
+
+      <!-- Calculator -->
+      <div class="tool-card calculator-card" aria-labelledby="calcTitle">
+        <h3 id="calcTitle">Simple Calculator</h3>
+        <div class="calc-row">
+          <label class="sr-only" for="num1">First number</label>
+          <input id="num1" inputmode="decimal" placeholder="First number" />
+        </div>
+        <div class="calc-row">
+          <label class="sr-only" for="num2">Second number</label>
+          <input id="num2" inputmode="decimal" placeholder="Second number" />
+        </div>
+        <div class="calc-actions" role="group" aria-label="Calculator operations">
+          <button class="op" data-op="+">+</button>
+          <button class="op" data-op="-">−</button>
+          <button class="op" data-op="*">×</button>
+          <button class="op" data-op="/">÷</button>
+          <button id="calcClear" class="muted">Clear</button>
+        </div>
+        <div id="calcResult" class="result" aria-live="polite">Result will appear here</div>
+      </div>
+
+      <!-- Task Tracker -->
+      <div class="tool-card todo-card" aria-labelledby="todoTitle">
+        <h3 id="todoTitle">Task Tracker</h3>
+
+        <div class="todo-controls">
+          <label class="sr-only" for="taskInput">New task</label>
+          <input id="taskInput" placeholder="Add a new task" />
+          <button id="taskAdd">Add</button>
+          <button id="taskClearAll" class="muted">Clear All</button>
+        </div>
+
+        <p class="counter">Total tasks: <span id="counter">0</span></p>
+        <p id="todoError" class="form-error" aria-live="assertive"></p>
+
+        <ul id="taskList" class="task-list" aria-live="polite"></ul>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- PROFILE GENERATOR (Task 8) -->
+  <section id="profile" class="profile container" aria-label="Random user generator">
+    <h2>Dynamic User Profile</h2>
+    <div class="profile-card" id="profileCard" role="region" aria-live="polite">
+      <div class="profile-media">
+        <div id="profileSpinner" class="spinner" aria-hidden="true"></div>
+        <img id="profileImage" src="" alt="Random user" />
+      </div>
+      <div class="profile-body">
+        <h3 id="userName">—</h3>
+        <p id="userEmail" class="muted">—</p>
+        <p id="userExtra" class="muted small"></p>
+        <div class="profile-actions">
+          <button id="genUser">Generate New User</button>
+        </div>
+        <p id="profileError" class="form-error" aria-live="assertive"></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- BLOG ARTICLE (Task 6) -->
+  <section id="blog" class="blog container">
+    <h2>Why Web Skills Matter in 2025</h2>
+    <div class="article">
+      <p class="meta">By <strong>Azan Raza</strong> | Sep 4, 2025</p>
+      <img class="featured" src="https://images.pexels.com/photos/8438923/pexels-photo-8438923.jpeg"
+           alt="Developer working on a laptop" />
+      <p>Web development is evolving at a rapid pace. With new frameworks, tools, and practices emerging, developers need to stay up-to-date.</p>
+
+      <h3>1. Rise of AI Tools</h3>
+      <p>Artificial Intelligence is now part of the developer's toolkit, from code suggestions to automated testing.</p>
+
+      <h4>How AI helps</h4>
+      <p>AI speeds up repetitive tasks, reduces bugs, and allows developers to focus on creative problem-solving.</p>
+
+      <blockquote class="pull-quote">“AI won’t replace developers, but developers using AI will replace those who don’t.”</blockquote>
+
+      <h3>2. Focus on Performance</h3>
+      <p>Users expect fast experiences. Performance optimization and lightweight libraries matter more than ever.</p>
+
+      <h3>3. Mobile-first approach</h3>
+      <p>Most users are on mobile, so design and deliver mobile-first experiences.</p>
+    </div>
+  </section>
+
+  <!-- FAQ (Task 3) -->
+  <section id="faq" class="faq container" aria-label="Frequently asked questions">
+    <h2>FAQ</h2>
+
+    <div class="qa">
+      <button class="acc-btn" aria-expanded="false" aria-controls="ans1" id="q1">What is pricing?<span class="arrow">▸</span></button>
+      <div id="ans1" class="acc-panel" role="region" aria-labelledby="q1" hidden>
+        <p>We offer a free tier and paid plans for individuals and teams depending on features.</p>
+      </div>
+    </div>
+
+    <div class="qa">
+      <button class="acc-btn" aria-expanded="false" aria-controls="ans2" id="q2">Do you provide certificates?<span class="arrow">▸</span></button>
+      <div id="ans2" class="acc-panel" role="region" aria-labelledby="q2" hidden>
+        <p>Yes — completion certificates are available for many modules after finishing projects.</p>
+      </div>
+    </div>
+
+    <div class="qa">
+      <button class="acc-btn" aria-expanded="false" aria-controls="ans3" id="q3">How to contact support?<span class="arrow">▸</span></button>
+      <div id="ans3" class="acc-panel" role="region" aria-labelledby="q3" hidden>
+        <p>Use the feedback form or email support@cortexis.example (example).</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEEDBACK FORM (Task 9) -->
+  <section id="feedback" class="feedback container">
+    <h2>Client Feedback</h2>
+
+    <form id="feedbackForm" novalidate>
+      <label for="name">Name *</label>
+      <input id="name" name="name" required />
+      <div class="error" id="nameError" aria-live="assertive"></div>
+
+      <label for="email">Email *</label>
+      <input id="email" name="email" inputmode="email" required />
+      <div class="error" id="emailError" aria-live="assertive"></div>
+
+      <label for="rating">Rating *</label>
+      <select id="rating" name="rating" required>
+        <option value="">--Select--</option>
+        <option value="1">1 - Poor</option>
+        <option value="2">2</option>
+        <option value="3">3 - Average</option>
+        <option value="4">4</option>
+        <option value="5">5 - Excellent</option>
+      </select>
+      <div class="error" id="ratingError" aria-live="assertive"></div>
+
+      <label for="message">Message *</label>
+      <textarea id="message" name="message" rows="4" required></textarea>
+      <div class="error" id="messageError" aria-live="assertive"></div>
+
+      <div class="form-actions">
+        <button type="submit" class="btn">Submit</button>
+      </div>
+    </form>
+
+    <div id="successMessage" class="success" role="status" aria-live="polite">✅ Thank you for your feedback!</div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+  <div class="container footer-inner">
+    <p class="copyright">© 2025 Cortexis Learning Hub</p>
+
+    <div class="social-links" aria-label="Social links">
+      <!-- Font Awesome icons (if CDN available) -->
+      <a href="#" class="social" aria-label="Facebook (fake)" title="Facebook" target="_blank" rel="noopener noreferrer">
+        <i class="fab fa-facebook-f" aria-hidden="true"></i>
+        <span class="sr-only">Facebook</span>
+      </a>
+
+      <a href="#" class="social" aria-label="Twitter (fake)" title="Twitter" target="_blank" rel="noopener noreferrer">
+        <i class="fab fa-twitter" aria-hidden="true"></i>
+        <span class="sr-only">Twitter</span>
+      </a>
+
+      <a href="#" class="social" aria-label="LinkedIn (fake)" title="LinkedIn" target="_blank" rel="noopener noreferrer">
+        <i class="fab fa-linkedin-in" aria-hidden="true"></i>
+        <span class="sr-only">LinkedIn</span>
+      </a>
+
+      <!-- Emoji fallback (shown only if FA not loaded) -->
+      <a href="#" class="social emoji-fallback" aria-label="Website" title="Website">
+        🌐
+        <span class="sr-only">Website</span>
+      </a>
+    </div>
+  </div>
+</footer>
+
+  <!-- Main JS -->
+  <script src="index.js" defer></script>
+</body>
+</html>
